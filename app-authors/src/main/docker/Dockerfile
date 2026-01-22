@@ -1,5 +1,6 @@
-#docker build -f src/main/docker/Dockerfile -t app-authors .
-
+#docker build -f src/main/docker/Dockerfile -t jjarteaga/app-authors .
+#docker push
+#docker compose -f docker-compose-metricas.yml up -d
 FROM eclipse-temurin:21.0.9_10-jre-alpine-3.23
 ENV LANGUAGE='en_US:en'
 
